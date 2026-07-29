@@ -1,0 +1,71 @@
+@charset "UTF-8";
+
+@use "parts/header";
+@use "parts/main";
+@use "parts/footer";
+
+img,
+video {
+  width: 100%;
+  object-fit: cover;
+  vertical-align: bottom;
+}
+
+a {
+  text-decoration-line: none;
+}
+
+li {
+  list-style: none;
+}
+
+.container {
+  width: 400px;
+}
+
+@media (max-width: 1260px) {
+  .container {
+    width: 100%;
+  }
+
+}
+
+
+
+
+.wrapper {
+  width: 400px;
+  margin: 0 auto;
+}
+
+body {
+//   display: flex;
+  font-family: "Noto Sans JP", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+@media (max-width: 1260px) {
+  body {
+    // display: flex;
+    flex-direction: column;
+  }
+
+  .container {
+    width: 100%;
+  }
+  
+  .wrapper {
+    width: 100%;
+    margin-top: 90px;
+  }
+}
+
+* {
+  color: #775939;
+}
+
+ul {
+  padding: 0;
+}

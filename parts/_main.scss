@@ -1,0 +1,590 @@
+main {
+  width: 450px;
+  // width: 33.333vw;
+  margin-left: 400px;
+  // margin-right: 500px;
+  // background-color: #fcf9f4;
+}
+
+@media (max-width: 1260px) {
+  main {
+    margin: 0 auto;
+  }
+}
+
+.fadein {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 1s;
+}
+
+.section-about,
+.section-cats,
+.section-menu,
+.section-access {
+  padding-block: 50px;
+  margin-inline: 10px;
+  border-bottom: 2px dotted #775939;
+}
+
+.section-top {
+  padding-top: 10px;
+  margin-inline: 10px;
+}
+
+@media (max-width: 1260px) {
+  section {
+    padding-top: 80px;
+  }
+}
+
+.section-title {
+  color: #a97db8;
+  font-size: 32px;
+  margin-block: 20px;
+
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+}
+
+.second-title {
+  margin-block: 20px;
+}
+
+.section-texts {
+  font-size: 16px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+section p {
+  margin-block: 10px 30px;
+}
+
+// TOP
+
+.mainvisual {
+  width: 100%;
+  height: 600px;
+  position: relative;
+
+  p {
+    color: white;
+    position: absolute;
+    bottom: 100px;
+    left: 20px;
+  }
+}
+
+.fade {
+  width: 100%;
+  position: relative;
+  height: 600px;
+
+  li {
+    opacity: 0;
+    animation: fade 15s infinite;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+  }
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  li::after {
+    position: absolute;
+    content: "";
+    top: 0;
+    bottom: -4px;
+    left: 0;
+    right: 0;
+    box-shadow: inset 0 0 15px 15px #fcf9f4;
+  }
+}
+
+.fade li:nth-of-type(1) {
+  animation-delay: 0s;
+}
+.fade li:nth-of-type(2) {
+  animation-delay: 5s;
+}
+.fade li:nth-of-type(3) {
+  animation-delay: 10s;
+}
+
+@keyframes fade {
+  0% {
+    opacity: 0;
+  }
+
+  15% {
+    opacity: 1;
+  }
+
+  30% {
+    opacity: 1;
+  }
+
+  45% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
+.scroll-sign {
+  position: relative;
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+@media (max-width: 1260px) {
+  .scroll-sign {
+    margin-bottom: 0;
+  }
+}
+
+.scroll-sign::after,
+.scroll-sign::before {
+  position: absolute;
+  content: "";
+  background-color: #775939;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.scroll-sign::after {
+  width: 2px;
+  height: 50px;
+}
+
+.scroll-sign::before {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+// About Us
+
+.safety-care {
+  background-color: #775939;
+  color: white;
+  font-weight: bold;
+  width: 200px;
+  padding-block: 10px;
+  margin-block: 50px 0;
+  margin-inline: auto;
+  text-align: center;
+  border-radius: 50px;
+}
+
+.slide-items {
+  width: 100%;
+  height: 100%;
+
+  li {
+    margin: 0 2px;
+  }
+}
+
+.slide-items img {
+  width: 100%;
+  object-fit: cover;
+}
+
+// 安心・安全への取り組み
+
+.care1,
+.care2,
+.care3 {
+  background-color: white;
+  border: 2px solid #775939;
+  width: 400px;
+  height: 150px;
+  border-radius: 20px;
+  display: flex;
+  margin: 20px auto;
+}
+
+.care-img {
+  width: 90px;
+  height: 90px;
+  margin: auto 20px;
+}
+
+.care1,
+.care2,
+.care3 {
+  .care-texts {
+    margin-block: auto;
+    margin-right: 30px;
+  }
+}
+
+.care-title {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.care-text {
+  font-size: 12px;
+  margin-block: 10px;
+}
+
+/* Our Cats */
+
+// 全猫メニュー
+
+.profile-menu {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+
+  li {
+    border-radius: 20px;
+    padding: 0;
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    position: relative;
+  }
+
+  li:hover {
+    opacity: 0.5;
+  }
+
+  button {
+    width: 100%;
+    height: 100%;
+  }
+
+  img {
+    border-radius: 20px;
+  }
+
+  .name-en,
+  .name-ja {
+    position: absolute;
+    bottom: 10px;
+    left: 20px;
+  }
+
+  .name-en {
+    font-size: 24px;
+    font-weight: bold;
+    opacity: 0.6;
+    color: #fcf9f4;
+  }
+
+  .name-ja {
+    font-size: 12px;
+    color: white;
+    font-weight: bold;
+  }
+}
+
+// 猫プロフィールモーダル
+
+.modal-mask {
+  // visibility: hidden;
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: black;
+  opacity: 0.6;
+  z-index: 1000;
+  cursor: pointer;
+}
+
+// .sample {
+//   width: 100%;
+//   height: 100%;
+//   background-color: black;
+//   position: fixed;
+//   top: 0;
+//   left: 0;
+//   z-index: 10000;
+// }
+
+.modal-close {
+  text-align: right;
+  cursor: pointer;
+}
+
+.modal {
+  width: 350px;
+  margin: 20px auto;
+  border-radius: 20px;
+  background-color: #fcf9f4;
+  border: 1px solid #775939;
+  // display: flex;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1001;
+  display: none;
+  transition: all 0.5s;
+}
+
+.modal-content {
+  margin: 20px;
+}
+
+.page-number {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.modal-img {
+  margin: 20px;
+
+  img {
+    border-radius: 20px;
+  }
+}
+
+.modal-texts {
+  margin-inline: 20px;
+
+  p {
+    font-size: 14px;
+    margin-block: 20px 30px;
+  }
+}
+
+.modal-item {
+  border-bottom: 2px dotted #a97db8;
+  display: flex;
+  padding-block: 10px;
+}
+
+.modal-en {
+  font-size: 12px;
+  width: 40%;
+}
+
+.modal-ja {
+  font-size: 14px;
+  width: 60%;
+}
+
+.next-btn {
+  position: relative;
+  margin: 5px;
+}
+
+.to-right,
+.to-left {
+  width: 30px;
+  background-color: white;
+  border: 1.5px solid #775939;
+  border-radius: 100%;
+  position: absolute;
+  top: 50%;
+}
+
+.to-right {
+  left: 96%;
+}
+
+.to-left {
+  right: 96%;
+}
+
+.open .modal {
+  opacity: 1;
+}
+
+// Pricing
+
+.standard-plan,
+.extension-time {
+  background-color: white;
+  border: 1px solid #cdc5ba;
+  border-radius: 20px;
+  padding: 20px;
+  margin-block: 20px;
+}
+
+.relax-plan {
+  background-color: white;
+  border: 1px solid #775939;
+  border-radius: 20px;
+  padding: 20px;
+  position: relative;
+
+  .recommend {
+    background-color: #775939;
+    color: white;
+    padding: 5px;
+    width: 70px;
+    font-size: 10px;
+    text-align: center;
+    position: absolute;
+    top: -10px;
+    right: 20px;
+    border-radius: 20px;
+  }
+}
+
+.plan {
+  display: flex;
+  justify-content: space-between;
+}
+
+.plan-title {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.time {
+  font-size: 14px;
+}
+
+.plan-price {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.plan-item {
+  display: flex;
+  align-items: center;
+}
+
+.plan-icon {
+  width: 15px;
+  height: 15px;
+  margin-right: 5px;
+}
+
+// ドリンク／スイーツ
+
+.tab-container {
+  width: 100%;
+}
+
+.tab-title {
+  border-radius: 20px;
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+
+  li {
+    width: 50px;
+    height: 50px;
+    width: 100px;
+    background-color: #cdc5ba;
+    border: 1px solid #775939;
+    border-radius: 20px;
+    text-align: center;
+  }
+
+  a {
+    font-weight: bold;
+    background-color: #cdc5ba;
+  }
+
+  img {
+    width: 20px;
+    height: 20px;
+  }
+
+  .select {
+    background-color: white;
+
+    a {
+      background-color: white;
+    }
+  }
+}
+
+#tab .menu-item {
+  display: none;
+}
+
+#tab .menu-item.select {
+  display: block;
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  min-height: 400px;
+}
+
+.menu-name {
+  margin-block: 10px;
+}
+
+.menu-price {
+  font-weight: bold;
+}
+
+.seasonal-sign {
+  margin-block: 10px;
+  font-weight: bold;
+
+  img {
+    width: 20px;
+    height: 20px;
+    margin-right: 5px;
+  }
+}
+
+iframe {
+  width: 100%;
+}
+
+// アクセス
+
+.access-title,
+.info-title {
+  font-weight: bold;
+  margin-block: 10px;
+  border-bottom: 1px dotted #775939;
+}
+
+small {
+  font-size: 12px;
+  display: block;
+  text-align: center;
+  margin-block: 12px;
+}
+
+// お知らせ
+
+.news {
+  background-color: white;
+  padding: 10px;
+}
+
+.news-article {
+  width: 100%;
+  border-block: 2px dotted #a97db8;
+  display: flex;
+}
+
+.post-date {
+  width: 30%;
+  padding: 10px;
+}
+
+.article-title {
+  width: 70%;
+  padding: 10px;
+}

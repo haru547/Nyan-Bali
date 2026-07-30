@@ -1,0 +1,42 @@
+footer {
+  height: 100vh;
+  width: 38vw;
+  position: fixed;
+  top: 0;
+  right: 0;
+  background-color: #fcf9f4;
+  overflow-y: auto;
+}
+
+.news {
+  background-color: white;
+  width: auto;
+  min-height: 300px;
+  padding: 20px 30px;
+  margin: 50px;
+  border-radius: 20px;
+}
+
+
+small {
+  color: #775939;
+}
+
+@media (max-width: 1260px) {
+  footer {
+    position: static;
+    width: 100%;
+    height: auto;
+    background-color: white;
+
+    .news{
+      background-color: #fcf9f4;
+      border: 1px solid #775939;
+    }
+
+  }
+
+  small {
+    color: #775939;
+  }
+}
